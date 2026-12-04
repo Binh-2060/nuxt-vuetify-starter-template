@@ -2,13 +2,15 @@ FROM node:22-alpine3.24 as builder
 
 WORKDIR /usr/src/app
 
-COPY package*.json ./
+RUN corepack enable
 
-RUN yarn install 
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
+
+RUN pnpm install --frozen-lockfile
 
 COPY . .
 
-RUN yarn generate 
+RUN pnpm generate
 
 FROM nginx:1.30-alpine3.24 as production
 

@@ -15,7 +15,7 @@ Work through every task in this order.
 
 ## 3. Before you finish
 
-1. Run `yarn generate` and make sure it builds without errors.
+1. Run `pnpm generate` and make sure it builds without errors.
 2. If you changed `.ts` or `.vue` files, also run the type-check command from `AGENTS.md`. Fix errors in code you touched. List errors in other code under **Out of scope**.
 3. If you only changed Markdown, you can skip both. Say that you skipped them.
 
@@ -27,7 +27,7 @@ End every task with:
 
 - **Branch:** the branch you're on.
 - **Changed:** each file you changed, with one line on what changed.
-- **Checks:** the result of `yarn generate` and the type-check, or that you skipped them and why.
+- **Checks:** the result of `pnpm generate` and the type-check, or that you skipped them and why.
 - **Not done / unverified:** anything you skipped, couldn't check, or assumed.
 - **Out of scope:** issues you found but didn't fix (see `03-scope.md`).
 
