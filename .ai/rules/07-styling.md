@@ -19,7 +19,7 @@ Use Vuetify first. Write custom CSS only when Vuetify can't do it.
 - No inline `style="..."` or `:style` for things a Vuetify prop or class can do.
 - When you do need CSS, put it in `<style scoped lang="scss">` in that component.
 - `assets/css/style.scss` is for app-wide styles (fonts, Vuetify overrides). Ask before you change it.
-- Don't set `font-family`. The app font (Noto Sans Lao) is set globally.
+- Don't set `font-family`. The app font stack is set globally in `assets/css/style.scss`: Roboto for English, with NotoSansLao as the fallback for Lao characters.
 - Avoid `!important` and deep overrides of Vuetify internals (`:deep(.v-field__...)`). If you can't avoid them, explain why in a short comment.
 
 ## Existing code
