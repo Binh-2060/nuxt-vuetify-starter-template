@@ -20,13 +20,13 @@ Topic rules aren't loaded automatically. Before you plan or edit code in an area
 
 ## Commands
 
-Package manager is **yarn** (v1, pinned via `packageManager`).
+Package manager is **pnpm** (pinned via `packageManager`). Dependencies allowed to run build scripts are listed under `allowBuilds` in `pnpm-workspace.yaml`.
 
-- `yarn install`: installs deps. `postinstall` runs `nuxt prepare` (regenerates `.nuxt/` types, which `tsconfig.json` extends).
-- `yarn dev`: dev server on http://localhost:3000 with `VITE_APP_ENV=local`.
-- `yarn generate`: static build (the production path) → `.output/public`. Stamps `BUILD_DATE`. Does **not** type-check.
+- `pnpm install`: installs deps. `postinstall` runs `nuxt prepare` (regenerates `.nuxt/` types, which `tsconfig.json` extends).
+- `pnpm dev`: dev server on http://localhost:3000 with `VITE_APP_ENV=local`.
+- `pnpm generate`: static build (the production path) → `.output/public`. Stamps `BUILD_DATE`. Does **not** type-check.
 - Type-check: `npx -y -p typescript@5 -p vue-tsc@2 vue-tsc --noEmit -p .nuxt/tsconfig.app.json`. `vue-tsc` isn't a dependency, so `nuxi typecheck` fails.
-- `yarn build` / `yarn preview`: standard Nuxt build and preview.
+- `pnpm build` / `pnpm preview`: standard Nuxt build and preview.
 
 No test runner, linter or formatter is configured.
 
